@@ -1,6 +1,6 @@
 # Customer Segmentation & CLV Analytics
 
-**🔴 Live Demo → [Coming Soon on Streamlit Cloud]**
+**🔴 Live Demo → [customer-segmentation.streamlit.app](https://customer-segmentation-axiaamtcicyv9yg4xpzpv8.streamlit.app)**
 
 An RFM (Recency, Frequency, Monetary) customer segmentation and Customer Lifetime Value analytics dashboard analyzing 50,000+ customers across 9 behavioral segments. The same methodology used by Amazon, Shopify, Salesforce, and every major retail and SaaS analytics team.
 
